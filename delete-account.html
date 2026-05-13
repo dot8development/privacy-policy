@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - Wedding Planner - Dot8 Development</title>
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --accent: #4a6cf7;
+            --danger: #d33a3a;
+            --danger-dark: #b32626;
+            --text: #333;
+            --light-bg: #f8f9fa;
+            --border: #e0e0e0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            opacity: 0.85;
+            font-size: 1rem;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        p, li {
+            margin-bottom: 0.6rem;
+            font-size: 1rem;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .warning-box {
+            background: #fff5f5;
+            border-left: 4px solid var(--danger);
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .warning-box strong {
+            color: var(--danger);
+        }
+
+        form {
+            margin-top: 1.5rem;
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 0.7rem 0.9rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-family: inherit;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            margin: 1.25rem 0 1.5rem;
+        }
+
+        .checkbox-row input {
+            margin-top: 0.25rem;
+        }
+
+        .checkbox-row label {
+            font-weight: 400;
+            margin: 0;
+            color: var(--text);
+        }
+
+        button {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background: var(--danger);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.15s ease;
+        }
+
+        button:hover:not(:disabled) {
+            background: var(--danger-dark);
+        }
+
+        button:disabled {
+            background: #bbb;
+            cursor: not-allowed;
+        }
+
+        .feedback {
+            margin-top: 1.25rem;
+            padding: 0.9rem 1rem;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            display: none;
+        }
+
+        .feedback.success {
+            background: #e8f5e9;
+            color: #1b5e20;
+            border: 1px solid #a5d6a7;
+            display: block;
+        }
+
+        .feedback.error {
+            background: #fdecea;
+            color: #b32626;
+            border: 1px solid #f5c2c0;
+            display: block;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: var(--light-bg);
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        @media (max-width: 600px) {
+            header { padding: 2rem 1rem; }
+            header h1 { font-size: 1.5rem; }
+            .container { padding: 1.5rem 1rem 3rem; }
+            form { padding: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Delete Your Account</h1>
+    <p>Wedding Planner — Dot8 Development</p>
+</header>
+
+<div class="container">
+
+    <p>This page lets you permanently delete your Wedding Planner account and all data associated with it.
+    To proceed, sign in below with the email and password you used when registering in the app.</p>
+
+    <h2>What will be deleted</h2>
+    <ul>
+        <li>Your account (email, name, password hash)</li>
+        <li>Your wedding details (couple names, date, location)</li>
+        <li>All guests, RSVP statuses, and bridal party assignments</li>
+        <li>All checklist items, including custom items and notes</li>
+        <li>All vendors, contact details, and payment tracking</li>
+        <li>Seating arrangements, room layout, and table assignments</li>
+        <li>Timeline events and day-of schedule</li>
+        <li>Any backups stored on our servers</li>
+    </ul>
+
+    <div class="warning-box">
+        <p><strong>This action is permanent and irreversible.</strong> Once your account is deleted,
+        your data cannot be recovered. If you want to keep a copy, export a backup from the Account
+        screen in the app before continuing.</p>
+    </div>
+
+    <form id="deleteForm" novalidate>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required>
+
+        <div class="checkbox-row">
+            <input type="checkbox" id="confirm" required>
+            <label for="confirm">I understand that this will permanently delete my account and all
+            associated data, and that this action cannot be undone.</label>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Permanently Delete My Account</button>
+
+        <div class="feedback" id="feedback"></div>
+    </form>
+
+    <h2>Need help?</h2>
+    <p>If you can't sign in or have any questions, email us at
+    <a href="mailto:dot8development@gmail.com">dot8development@gmail.com</a> and we'll handle the
+    deletion request manually within 30 days.</p>
+
+</div>
+
+<footer>
+    &copy; 2026 Dot8 Development. All rights reserved.
+    &middot; <a href="index.html">Privacy Policy</a>
+</footer>
+
+<script>
+    const API_BASE = 'https://dot8servers.com/api/wedding-planner';
+
+    const form = document.getElementById('deleteForm');
+    const emailInput = document.getElementById('email');
+    const passwordInput = document.getElementById('password');
+    const confirmCheckbox = document.getElementById('confirm');
+    const submitBtn = document.getElementById('submitBtn');
+    const feedback = document.getElementById('feedback');
+
+    function updateButtonState() {
+        const ready = emailInput.value.trim() !== '' &&
+                      passwordInput.value !== '' &&
+                      confirmCheckbox.checked;
+        submitBtn.disabled = !ready;
+    }
+
+    emailInput.addEventListener('input', updateButtonState);
+    passwordInput.addEventListener('input', updateButtonState);
+    confirmCheckbox.addEventListener('change', updateButtonState);
+
+    function showFeedback(message, type) {
+        feedback.textContent = message;
+        feedback.className = 'feedback ' + type;
+    }
+
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Deleting...';
+        feedback.className = 'feedback';
+        feedback.textContent = '';
+
+        try {
+            const response = await fetch(API_BASE + '/auth/account', {
+                method: 'DELETE',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    email: emailInput.value.trim(),
+                    password: passwordInput.value,
+                }),
+            });
+
+            const data = await response.json().catch(() => ({}));
+
+            if (response.ok) {
+                form.reset();
+                showFeedback(
+                    'Your account and all associated data have been permanently deleted.',
+                    'success'
+                );
+                submitBtn.textContent = 'Account Deleted';
+            } else if (response.status === 401) {
+                showFeedback(
+                    'The email or password is incorrect. Please try again.',
+                    'error'
+                );
+                submitBtn.textContent = 'Permanently Delete My Account';
+                submitBtn.disabled = false;
+            } else {
+                showFeedback(
+                    data.error || 'Something went wrong. Please try again later.',
+                    'error'
+                );
+                submitBtn.textContent = 'Permanently Delete My Account';
+                submitBtn.disabled = false;
+            }
+        } catch (e) {
+            showFeedback(
+                'Could not reach the server. Please check your internet connection and try again.',
+                'error'
+            );
+            submitBtn.textContent = 'Permanently Delete My Account';
+            submitBtn.disabled = false;
+        }
+    });
+</script>
+
+</body>
+</html>
