@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Dot8 Development</title>
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --accent: #4a6cf7;
+            --text: #333;
+            --light-bg: #f8f9fa;
+            --border: #e0e0e0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            opacity: 0.85;
+            font-size: 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-top: 2.5rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p, li {
+            margin-bottom: 0.6rem;
+            font-size: 1rem;
+        }
+
+        ul, ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box {
+            background: var(--light-bg);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-card {
+            background: var(--light-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .contact-card .email {
+            display: inline-block;
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 0.5rem 0;
+        }
+
+        .contact-card .note {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        details {
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            margin-bottom: 0.75rem;
+            background: #fff;
+        }
+
+        details summary {
+            cursor: pointer;
+            padding: 0.9rem 1.1rem;
+            font-weight: 600;
+            color: var(--primary);
+            list-style-position: inside;
+        }
+
+        details[open] summary {
+            border-bottom: 1px solid var(--border);
+            background: var(--light-bg);
+            border-radius: 6px 6px 0 0;
+        }
+
+        details .answer {
+            padding: 0.9rem 1.1rem;
+        }
+
+        details .answer p:last-child {
+            margin-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: var(--light-bg);
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        footer a {
+            margin: 0 0.5rem;
+        }
+
+        @media (max-width: 600px) {
+            header { padding: 2rem 1rem; }
+            header h1 { font-size: 1.5rem; }
+            .container { padding: 1.5rem 1rem 3rem; }
+            h2 { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>App Support</h1>
+    <p>Dot8 Development</p>
+</header>
+
+<div class="container">
+
+    <p>Welcome to the support page for apps published by <strong>Dot8 Development</strong>,
+    including <strong>TrainTracker</strong>. If you have a question, found a bug, or want to
+    suggest a feature, we're happy to help.</p>
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-card">
+        <p>The fastest way to reach us is by email:</p>
+        <a class="email" href="mailto:dot8development@gmail.com?subject=App%20Support">dot8development@gmail.com</a>
+        <p class="note">We usually respond within 1–2 business days.</p>
+    </div>
+
+    <p>To help us resolve your issue quickly, please include:</p>
+    <ul>
+        <li>The name of the app (e.g., TrainTracker) and its version</li>
+        <li>Your device model and OS version (e.g., iPhone 15, iOS 18.5)</li>
+        <li>A description of the problem and, if possible, steps to reproduce it</li>
+        <li>Screenshots or screen recordings, if relevant</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>TrainTracker</h3>
+
+    <details>
+        <summary>Where does the train data come from?</summary>
+        <div class="answer">
+            <p>TrainTracker aggregates real-time train information from official public data
+            sources, such as national transportation APIs (e.g., Trafikverket, Entur,
+            Digitraffic, Irish Rail). The data is fetched by our servers and streamed to
+            your device.</p>
+        </div>
+    </details>
+
+    <details>
+        <summary>Why is a train's position slightly off or delayed?</summary>
+        <div class="answer">
+            <p>Train positions are estimated from the reports published by the data providers,
+            which update at different intervals. A short delay or small position offset between
+            the app and the real world is normal and does not indicate a problem with your
+            device or connection.</p>
+        </div>
+    </details>
+
+    <details>
+        <summary>I don't see any trains on the map. What can I do?</summary>
+        <div class="answer">
+            <p>First, check that your device has an active internet connection. If you are
+            connected and still see no trains, the upstream data provider may be experiencing
+            an outage — this usually resolves on its own. If the problem persists for more
+            than a few hours, please <a href="mailto:dot8development@gmail.com?subject=TrainTracker%20-%20No%20trains%20visible">email us</a>.</p>
+        </div>
+    </details>
+
+    <details>
+        <summary>Does the app track my location?</summary>
+        <div class="answer">
+            <p>The trains you see on the map are public vehicle positions, not your personal
+            location. If the app ever needs access to your device's location (for example, to
+            center the map near you), it will ask for your permission first, and you can change
+            this at any time in your device settings. See our
+            <a href="index.html">Privacy Policy</a> for details.</p>
+        </div>
+    </details>
+
+    <h3>Account &amp; Data</h3>
+
+    <details>
+        <summary>How do I delete my account and data?</summary>
+        <div class="answer">
+            <p>You can request deletion of your account and associated data by following the
+            instructions on our <a href="delete-account.html">account deletion page</a>, or by
+            emailing us at
+            <a href="mailto:dot8development@gmail.com?subject=Account%20Deletion%20Request">dot8development@gmail.com</a>.
+            Account data is deleted within 30 days of the request.</p>
+        </div>
+    </details>
+
+    <details>
+        <summary>How is my data handled?</summary>
+        <div class="answer">
+            <p>Our data practices are described in full in our
+            <a href="index.html">Privacy Policy</a>. In short: we do not sell your personal
+            information, and our apps only collect what is needed for their functionality.</p>
+        </div>
+    </details>
+
+    <h2>Report a Bug or Request a Feature</h2>
+    <p>Found something broken, or have an idea that would make the app better? Send it to
+    <a href="mailto:dot8development@gmail.com?subject=Bug%20Report%20%2F%20Feature%20Request">dot8development@gmail.com</a>
+    — we read every message. Please mention the app name and version in your email.</p>
+
+    <div class="highlight-box">
+        <strong>Tip:</strong> You can find the app version in the App Store listing, or on the
+        app's page in your device's settings.
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 Dot8 Development. All rights reserved.<br>
+    <a href="index.html">Privacy Policy</a> ·
+    <a href="support.html">Support</a> ·
+    <a href="delete-account.html">Delete Account</a>
+</footer>
+
+</body>
+</html>
